@@ -1,0 +1,26 @@
+
+Resultados para FE:
+Promedio - Rugosidad: 5.3282 ± 0.0260
+Promedio - Espesor: 6.5009 ± 0.0215
+Promedio - Altura máxima: 27.1333 ± 1.3098
+Promedio - Cobertura (> 10): 26.37% ± 0.19%
+Promedio - Cobertura (> 20): 0.35% ± 0.05%
+Promedio - Cobertura (> 30): 0.00% ± 0.00%
+Promedio - Cobertura (> 60): 0.00% ± 0.00%
+Distribución de etapas (%):
+  nucleacion: 0.00%
+  coalescencia: 100.00%
+  crecimiento: 0.00%
+
+Resultados para CR:
+Promedio - Rugosidad: 5.3549 ± 0.0171
+Promedio - Espesor: 6.5183 ± 0.0137
+Promedio - Altura máxima: 27.2000 ± 1.1662
+Promedio - Cobertura (> 10): 26.63% ± 0.13%
+Promedio - Cobertura (> 20): 0.38% ± 0.03%
+Promedio - Cobertura (> 30): 0.00% ± 0.00%
+Promedio - Cobertura (> 60): 0.00% ± 0.00%
+Distribución de etapas (%):
+  nucleacion: 0.00%
+  coalescencia: 100.00%
+  crecimiento: 0.00%
